@@ -1,0 +1,17 @@
+git config --global user.name nicoly-athayde
+git config --global user.email nicolyathayde4@gmail.com
+
+-- Config Firebase
+const firebaseConfig = {
+  apiKey: "AIzaSyCB0rYnb_FL-YeSmkfVgvLrtKh1kp0fEAo",
+  authDomain: "tictactoe-realtime8.firebaseapp.com",
+  databaseURL: "https://tictactoe-realtime8-default-rtdb.firebaseio.com",
+  projectId: "tictactoe-realtime8",
+  storageBucket: "tictactoe-realtime8.firebasestorage.app",
+  messagingSenderId: "917168677291",
+  appId: "1:917168677291:web:055003042b3733f62932ee"
+};
+
+
+-- Criar projeto
+npx create-expo-app tictactoe --template blank-typescript
